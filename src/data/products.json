@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Minimalist Phone Stand",
+    "description": "Adjustable aluminum stand for your desk or nightstand.",
+    "price": 19.99,
+    "image": "https://via.placeholder.com/300x300",
+    "category": "phone"
+  },
+  {
+    "id": "2",
+    "name": "Magnetic Cable Organizer",
+    "description": "Keep your cables tidy and accessible with this magnetic clip set.",
+    "price": 14.99,
+    "image": "https://via.placeholder.com/300x300",
+    "category": "home"
+  }
+]
